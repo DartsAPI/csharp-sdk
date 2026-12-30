@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>DartsApi</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Darts API</Authors>
+    <Description>Official C# client for the Darts API: darts results since 1994, three-dart averages, 180s, checkouts, player statistics, head to head, ratings, the Order of Merit, fixtures and live scores.</Description>
+    <PackageTags>darts darts-api darts-data darts-results darts-statistics order-of-merit live-scores sports-data sports-api sdk</PackageTags>
+    <PackageProjectUrl>https://dartsapi.com</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/DartsAPI/csharp-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="DartsApi.Tests" />
+  </ItemGroup>
+
+</Project>
